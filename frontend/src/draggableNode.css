@@ -1,0 +1,49 @@
+.draggable-node {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  cursor: grab;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.draggable-node:hover {
+  border-color: var(--color-brand-primary);
+  background: var(--color-bg-hover);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+}
+
+.draggable-node:focus-visible {
+  outline: none;
+  border-color: var(--color-brand-primary);
+  box-shadow: var(--shadow-focus), var(--shadow-md);
+}
+
+.draggable-node.dragging {
+  opacity: 0.5;
+  cursor: grabbing;
+}
+
+.draggable-node-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.draggable-node--customInput { border-left: 3px solid var(--color-brand-success); }
+.draggable-node--llm { border-left: 3px solid var(--color-brand-primary); }
+.draggable-node--text { border-left: 3px solid var(--color-brand-secondary); }
+.draggable-node--condition { border-left: 3px solid var(--color-brand-warning); }
+.draggable-node--transform { border-left: 3px solid var(--color-brand-warning); }
+.draggable-node--api { border-left: 3px solid var(--color-brand-primary); }
+.draggable-node--merge { border-left: 3px solid var(--color-brand-secondary); }
+.draggable-node--delay { border-left: 3px solid var(--color-text-muted); }
+.draggable-node--customOutput { border-left: 3px solid var(--color-brand-danger); }

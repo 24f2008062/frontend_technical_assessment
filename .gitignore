@@ -1,0 +1,37 @@
+# Repository-wide ignores
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/build/
+coverage/
+frontend/coverage/
+.pnp.*
+frontend/.pnp.*
+
+# Environment files
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+backend/.env
+backend/.env.*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
